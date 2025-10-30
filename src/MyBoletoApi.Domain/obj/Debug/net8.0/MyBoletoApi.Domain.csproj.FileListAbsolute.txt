@@ -1,0 +1,11 @@
+D:\MyApi\src\MyBoletoApi.Domain\bin\Debug\net8.0\MyBoletoApi.Domain.deps.json
+D:\MyApi\src\MyBoletoApi.Domain\bin\Debug\net8.0\MyBoletoApi.Domain.dll
+D:\MyApi\src\MyBoletoApi.Domain\bin\Debug\net8.0\MyBoletoApi.Domain.pdb
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.AssemblyInfoInputs.cache
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.AssemblyInfo.cs
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.csproj.CoreCompileInputs.cache
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.dll
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\refint\MyBoletoApi.Domain.dll
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\MyBoletoApi.Domain.pdb
+D:\MyApi\src\MyBoletoApi.Domain\obj\Debug\net8.0\ref\MyBoletoApi.Domain.dll

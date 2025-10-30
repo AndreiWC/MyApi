@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mgY7etOlbIxw7YX3WyVzLGLW1nh5QNuy0nqJO0GkOXs=",
+  "Source": "MyBoletoApi.Api",
+  "BasePath": "_content/MyBoletoApi.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,49 @@
+{
+  // Define o formato de configuração de tasks
+  "version": "2.0.0",
+  "tasks": [
+    {
+      //  Task para compilar o projeto completo
+      "label": "build-api",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/src/MyBoletoApi.Api/MyBoletoApi.Api.csproj"
+      ],
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      //  Task opcional para aplicar migrations
+      "label": "update-database",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "ef",
+        "database",
+        "update",
+        "--project",
+        "${workspaceFolder}/src/MyBoletoApi.Infrastructure/MyBoletoApi.Infrastructure.csproj"
+      ],
+      "problemMatcher": []
+    },
+    {
+      //  Task para executar a API (vai abrir o Swagger)
+      "label": "run-api",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "run",
+        "--project",
+        "${workspaceFolder}/src/MyBoletoApi.Api/MyBoletoApi.Api.csproj"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "dependsOn": ["build-api"] // builda antes de rodar
+    }
+  ]
+}

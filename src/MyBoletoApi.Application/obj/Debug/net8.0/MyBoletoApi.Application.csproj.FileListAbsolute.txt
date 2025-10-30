@@ -1,0 +1,15 @@
+D:\MyApi\src\MyBoletoApi.Application\bin\Debug\net8.0\MyBoletoApi.Application.deps.json
+D:\MyApi\src\MyBoletoApi.Application\bin\Debug\net8.0\MyBoletoApi.Application.dll
+D:\MyApi\src\MyBoletoApi.Application\bin\Debug\net8.0\MyBoletoApi.Application.pdb
+D:\MyApi\src\MyBoletoApi.Application\bin\Debug\net8.0\MyBoletoApi.Domain.dll
+D:\MyApi\src\MyBoletoApi.Application\bin\Debug\net8.0\MyBoletoApi.Domain.pdb
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.csproj.AssemblyReference.cache
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.AssemblyInfoInputs.cache
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.AssemblyInfo.cs
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.csproj.CoreCompileInputs.cache
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoleto.F4FAD32E.Up2Date
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.dll
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\refint\MyBoletoApi.Application.dll
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\MyBoletoApi.Application.pdb
+D:\MyApi\src\MyBoletoApi.Application\obj\Debug\net8.0\ref\MyBoletoApi.Application.dll

@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      //  Nome que aparecerá no menu de depuração
+      "name": "Run MyBoletoApi (Swagger)",
+      "type": "coreclr",
+      "request": "launch",
+
+      //  Task que roda antes de iniciar (definida no tasks.json)
+      "preLaunchTask": "build-api",
+
+      //  Caminho do executável gerado
+      "program": "${workspaceFolder}/src/MyBoletoApi.Api/bin/Debug/net8.0/MyBoletoApi.Api.dll",
+
+      //  Diretório base (onde está o csproj)
+      "cwd": "${workspaceFolder}/src/MyBoletoApi.Api",
+
+      //  Argumentos de execução (geralmente vazio)
+      "args": [],
+
+      //  Variáveis de ambiente
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        //  Mantém  portas configuradas
+        "ASPNETCORE_URLS": "https://localhost:7071;http://localhost:5071"
+      },
+
+      //  Abre o Swagger automaticamente quando o servidor estiver pronto
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)",
+        "uriFormat": "%s/swagger"
+      },
+
+      //  Mostra a saída no console interno
+      "console": "internalConsole",
+      "internalConsoleOptions": "openOnSessionStart"
+    }
+  ]
+}

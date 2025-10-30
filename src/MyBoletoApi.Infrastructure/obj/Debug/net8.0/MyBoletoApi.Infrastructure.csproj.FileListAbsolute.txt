@@ -1,0 +1,17 @@
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Infrastructure.deps.json
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Infrastructure.dll
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Infrastructure.pdb
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Domain.dll
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Domain.pdb
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.csproj.AssemblyReference.cache
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.AssemblyInfoInputs.cache
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.AssemblyInfo.cs
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.csproj.CoreCompileInputs.cache
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoleto.A9FF6578.Up2Date
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.dll
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\refint\MyBoletoApi.Infrastructure.dll
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.pdb
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\ref\MyBoletoApi.Infrastructure.dll
+D:\MyApi\src\MyBoletoApi.Infrastructure\bin\Debug\net8.0\MyBoletoApi.Infrastructure.runtimeconfig.json
+D:\MyApi\src\MyBoletoApi.Infrastructure\obj\Debug\net8.0\MyBoletoApi.Infrastructure.genruntimeconfig.cache
